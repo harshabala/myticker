@@ -184,3 +184,18 @@ Done:
 - `options.html`: replaced hardcoded dark-only `rgba(255, 255, 255, ...)` values on `.btn-secondary`, `.btn-secondary:hover`, `.provider-badge.optional`, `.wizard-step.is-next`, `.preview-table td`, and `.error-log-entry` with theme-aware CSS variables (`var(--bg-inset)`, `var(--bg-hover)`, `var(--material-elevated-shadow)`, `var(--border)`).
 Verified:
 - `npm run lint`: clean (0 errors, 0 warnings).
+
+## 2026-11-29, Antigravity (ns-myticker-2)
+Workstream: North Star Verification & Score Alignment
+Done:
+- Committed `44a09f8` (`options.html` reduced-motion `.toggle-slider::before` transition fix; `test_fixtures/test_ticker_render.mjs` SVG DOM mocks `createElementNS`, `createTextNode`, `append`).
+- Checked remaining non-owner items in `docs/plans/2026-11-13-north-star.md`: `check:layout` (`scripts/check-layout.mjs`), `test_fixtures/layout/known-failures.json` (`[]`), `STORE_LISTING.md`, `PRIVACY.md`, `RELEASING.md`, and `docs/layout-test-sites.md` are all in place (owner sign-off sheet already exists at `project-notes/north-star/review/sign-off.html`).
+Verified:
+- `npm run verify`: passed (`check` OK, `lint` 0 errors/0 warnings, `check:version` 0.5.0 consistent, `scan` 163 tracked files clean, `npm test` 129/129 passed).
+- `npm run smoke` (20x loop): `FINAL: pass=20 fail=0` (15/15 checks per run, including 13 layout fixtures with 0 known failures).
+- `npm run package`: `Packaged 25 files into dist/myticker-0.5.0.zip` (`137147 bytes`, `sha256 f0510a2fd99f91ff1240cc0453ac87c3fe4b84da3fab7e58e94c07dfe6b934fe`).
+Needs owner:
+- `live-site overlap check` (2 pts), `feel` (1 pt), `live-price run` with real key, and `publish` (Chrome Web Store submission).
+Commits: `44a09f8`, plus this log entry.
+Strict baseline score: 6/10.
+Plan score: 6/10 (unchanged — remaining points require owner)
