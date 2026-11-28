@@ -63,6 +63,17 @@ class Element extends EventTarget {
     };
   }
   appendChild(child) { child.parentNode = this; this.children.push(child); return child; }
+  append(...nodes) {
+    for (const node of nodes) {
+      if (typeof node === "string") {
+        const textEl = new Element("#text");
+        textEl._textContent = node;
+        this.appendChild(textEl);
+      } else if (node) {
+        this.appendChild(node);
+      }
+    }
+  }
   insertBefore(child, before) {
     child.parentNode = this;
     const index = this.children.indexOf(before);
@@ -92,6 +103,12 @@ class TestDocument extends EventTarget {
     this.body = null;
   }
   createElement(tagName) { return new Element(tagName); }
+  createElementNS(_ns, tagName) { return new Element(tagName); }
+  createTextNode(text) {
+    const node = new Element("#text");
+    node._textContent = String(text);
+    return node;
+  }
   querySelector(selector) {
     if (selector === "main") return this.chatgptShell;
     return selector === "dialog[open]" && this.chatgptDialog?.hasAttribute("open") ? this.chatgptDialog : null;
