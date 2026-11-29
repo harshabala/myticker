@@ -199,3 +199,15 @@ Needs owner:
 Commits: `44a09f8`, plus this log entry.
 Strict baseline score: 6/10.
 Plan score: 6/10 (unchanged — remaining points require owner)
+
+## 2026-11-29, Antigravity (ds-myticker)
+Workstream: Narada 3d — Design System Extraction & OpenPencil Spec (Task A1)
+Done:
+- Copied and extended `design/tools/extract_css_tokens.py` (supports comma-separated token files and HTML `<style>` blocks) and extracted `design/tokens.json` (69 tokens, 11 modes) and `design/motion.json` (12 motion tokens, 2 `@keyframes`: `pts-scroll` & `panelFadeIn`, 7 `prefers-reduced-motion` sources) from `brand.css` and `motion.css`.
+- Added `design/README.md`.
+- Built `design/myticker.fig` (OpenPencil v0.17.0) with 4 pages: `Tokens` (Dark/Light variable collection & swatches, type scale, 4-pt spacing & radii), `Motion` (duration/easing tokens, start/middle/end poses & reduced-motion behavior for `pts-scroll` and `panelFadeIn`), `States` (Ticker Tape, Popup controls, Options form across all 8 states), and `Screens` (Ticker Tape Overlay, Popup Holdings, Popup Watchlist, Options/Settings).
+- Exported 4 page screenshots to `design/screenshots/tokens.png`, `design/screenshots/motion.png`, `design/screenshots/states.png`, and `design/screenshots/screens.png`.
+Verified:
+- `openpencil lint design/myticker.fig --preset strict`: `0 errors, 737 warnings, 0 info` (`prefer-auto-layout: 117`, `text-style-required: 291`, `no-mixed-styles: 291`, `consistent-radius: 16`, `no-hardcoded-colors: 14`, `touch-target-size: 7`, `min-text-size: 1`).
+- `npm run verify`: passed (`check` OK, `lint` 0 errors/0 warnings, `check:version` 0.5.0 consistent, `scan` 167 tracked files clean, `npm test` 129/129 passed).
+Commits: `7cbc98f`, plus `design/myticker.fig`, `design/screenshots/`, and this log entry.
