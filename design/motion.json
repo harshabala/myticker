@@ -1,0 +1,130 @@
+{
+  "$description": "Motion tokens, every @keyframes (with steps and source) and reduced-motion handling.",
+  "keyframes": {
+    "panelFadeIn": [
+      {
+        "source": "popup.html:155",
+        "steps": {
+          "from": "opacity: 0; transform: translateY(2px);",
+          "to": "opacity: 1; transform: translateY(0);"
+        }
+      }
+    ],
+    "pts-scroll": [
+      {
+        "source": "ticker.css:263",
+        "steps": {
+          "0%": "transform: translateX(0);",
+          "100%": "transform: translateX(-50%);"
+        }
+      }
+    ]
+  },
+  "motion_tokens": {
+    "--ease-out": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "source": "motion.css:16"
+    },
+    "--ease-out-quint": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "source": "motion.css:17"
+    },
+    "--ease-press": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0.2, 0, 0, 1)",
+      "source": "motion.css:18"
+    },
+    "--ease-reversible": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "source": "motion.css:19"
+    },
+    "--ease-spring": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "cubicBezier",
+      "$value": "var(--ease-out-quint)",
+      "source": "motion.css:22"
+    },
+    "--ease-standard": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+      "source": "motion.css:15"
+    },
+    "--motion-bar-enter": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "duration",
+      "$value": "250ms",
+      "source": "motion.css:12"
+    },
+    "--motion-fast": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "duration",
+      "$value": "150ms",
+      "source": "motion.css:9"
+    },
+    "--motion-instant": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "duration",
+      "$value": "0ms",
+      "source": "motion.css:7"
+    },
+    "--motion-medium": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "duration",
+      "$value": "220ms",
+      "source": "motion.css:10"
+    },
+    "--motion-press": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "duration",
+      "$value": "100ms",
+      "source": "motion.css:8"
+    },
+    "--motion-slow": {
+      "$extensions": {
+        "modes": {}
+      },
+      "$type": "duration",
+      "$value": "280ms",
+      "source": "motion.css:11"
+    }
+  },
+  "reduced_motion_sources": [
+    "contentScript.js:158",
+    "motion.css:51",
+    "options.html:1160",
+    "options.js:121",
+    "popup.html:580",
+    "popup.js:117",
+    "ticker.css:272"
+  ]
+}
