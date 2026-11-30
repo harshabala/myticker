@@ -254,3 +254,13 @@ Done:
   - `docs/content-inventory.md` & `docs/superpowers/specs/2026-07-16-myticker-{gold-popup-surface-refinement,settings-form-cadence}.md`: minor label drift (`Settings` vs `MyTicker settings` on `popup.html:606`, `Save changes` on `options.html:2804`).
   - `docs/information-architecture.md`: no drift detected.
 - Rewrote `brand.md`, `DESIGN.md`, and `design/README.md` on `design/2026-11-30` from `design/tokens.json` and `design/motion.json` (no product code modified).
+
+## 2026-11-30, Antigravity (Strict Lint Triage — `design/2026-11-30`)
+Workstream: Design Spec — Strict Lint Triage (`design/2026-11-30`)
+Done:
+- Ran `openpencil lint design/myticker.fig --preset strict --json`: `0 errors, 760 warnings, 0 info`.
+- Confirmed top 3 warning rules and counts:
+  1. `text-style-required`: `307` (`Tokens`: 84, `Motion`: 68, `States`: 69, `Screens`: 86)
+  2. `no-mixed-styles`: `262` (`Tokens`: 84, `Motion`: 23, `States`: 69, `Screens`: 86)
+  3. `prefer-auto-layout`: `124` (`Tokens`: 38, `Motion`: 32, `States`: 34, `Screens`: 20)
+- Assessment: None of the top 3 warning rules hide a real A4 problem. `text-style-required` and `no-mixed-styles` appear uniformly on text layers due to `.fig` text-style serialization without Figma typography style bindings; `prefer-auto-layout` reflects intentional absolute-positioned showcase frames. No `.fig` or product code changes made.
