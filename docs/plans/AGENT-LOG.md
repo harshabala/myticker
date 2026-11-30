@@ -226,3 +226,19 @@ Screenshots:
 - After: `design/screenshots/motion.png`
 Verified:
 - `openpencil lint design/myticker.fig --preset strict`: `0 errors, 758 warnings, 0 info`
+
+## 2026-11-30, Antigravity (Task A4 — Design review, proposals only)
+Workstream: Design Review & Proposals (`design/2026-11-30`)
+Done:
+- Audited `design/myticker.fig`, `design/tokens.json`, `design/motion.json`, `design/screenshots/*.png`, and UI sources (`brand.css`, `motion.css`, `popup.html`, `options.html`, `ticker.css`) using `unslop` (in fixed order: spacing, color, icons, copy, type, layout, details, visuals, motion), `impeccable`, `design-motion-principles`, and `fixing-accessibility`.
+- Authored `design/CHANGES.md` with 10 prioritized proposals (WCAG AA contrast fixes for `--text-tertiary` light `#667181` -> `#535d6b` and `--pts-crypto-accent` light `#059669` -> `#047857`, unified gold `--border-focus`/`--focus-ring`, dark `:root` parity for `--text-secondary`/`--red`/`--yellow`, `--weight-display` `700` -> `600`, sentence-case `Total portfolio` kicker and concise watchlist placeholder, Phosphor check-circle icon in toast and centered `Dark` button label, `Pressed (0.97)` parity, easing token consolidation + unclipped `Motion` pills, and disabled state legibility + `--font-sans` label fix).
+- Updated `design/myticker.fig` visually across `Tokens`, `Motion`, `States`, and `Screens` pages without modifying product code.
+Screenshots:
+- `design/screenshots/tokens.png`
+- `design/screenshots/motion.png`
+- `design/screenshots/states.png`
+- `design/screenshots/screens.png`
+Verified:
+- `openpencil lint design/myticker.fig --preset strict`: `0 errors, 760 warnings, 0 info`
+
+Waiting for the owner to run /egm:egm-drift-report .
