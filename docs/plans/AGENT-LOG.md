@@ -211,3 +211,18 @@ Verified:
 - `openpencil lint design/myticker.fig --preset strict`: `0 errors, 737 warnings, 0 info` (`prefer-auto-layout: 117`, `text-style-required: 291`, `no-mixed-styles: 291`, `consistent-radius: 16`, `no-hardcoded-colors: 14`, `touch-target-size: 7`, `min-text-size: 1`).
 - `npm run verify`: passed (`check` OK, `lint` 0 errors/0 warnings, `check:version` 0.5.0 consistent, `scan` 167 tracked files clean, `npm test` 129/129 passed).
 Commits: `7cbc98f`, plus `design/myticker.fig`, `design/screenshots/`, and this log entry.
+
+## 2026-11-30, Antigravity (Task A3 — Make the Motion pages real)
+Workstream: Design Spec — Motion Page Realism
+Done:
+- Preserved `design/screenshots/motion-before.png` before updating `design/myticker.fig`.
+- Updated the `Motion` page in `design/myticker.fig` for both `@keyframes` blocks in `design/motion.json` (`pts-scroll` and `panelFadeIn`):
+  - `pts-scroll` (`ticker.css:263`): renders a clipped `560px` doubled ticker strip at real `translateX(0)` (`0px`), `translateX(-25%)` (`-140px`, marked `Middle — 50% (interpolated)`), `translateX(-50%)` (`-280px`), plus a 4th `reduced-motion` pose (`animation: none; transform: none; overflow-x: auto`).
+  - `panelFadeIn` (`popup.html:155`): renders the Holdings Summary card at real `opacity: 0; translateY(2px)`, `opacity: 0.5; translateY(1px)` (marked `Middle — 50% (interpolated)`), `opacity: 1; translateY(0)`, plus a 4th `reduced-motion` pose (`animation: none; opacity: 1; transform: none`).
+  - Included duration, easing, and reduced-motion behaviour for each keyframe.
+- Re-exported `design/screenshots/motion.png` and visually verified all 4 poses per keyframe differ and reflect real transforms and opacities.
+Screenshots:
+- Before: `design/screenshots/motion-before.png`
+- After: `design/screenshots/motion.png`
+Verified:
+- `openpencil lint design/myticker.fig --preset strict`: `0 errors, 758 warnings, 0 info`
