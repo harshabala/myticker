@@ -242,3 +242,15 @@ Verified:
 - `openpencil lint design/myticker.fig --preset strict`: `0 errors, 760 warnings, 0 info`
 
 Waiting for the owner to run /egm:egm-drift-report .
+
+## 2026-11-30, Antigravity (Task A5 — EGM drift check & doc rewrites)
+Workstream: Design Spec — Drift Report & Rewrites (`design/2026-11-30`)
+Done:
+- Executed `egm-drift-report` workflow across `DESIGN.md`, `brand.md`, `design/README.md`, `docs/information-architecture.md`, `docs/content-inventory.md`, and `docs/superpowers/specs/` against live code (`brand.css`, `motion.css`, `ticker.css`, `popup.html`, `options.html`, `design/tokens.json`, `design/motion.json`).
+- Saved drift report to `docs/reviews/egm/2026-11-30_DRIFT_REPORT.md`:
+  - `brand.md`: major drift (stale `#000000` / `#1C1C1E` / `#D4C08A` / `#9A8550` / `#30D158` / `#248A3D` hexes, missing `data-theme` modes, outdated strip blur claim, incomplete motion summary).
+  - `DESIGN.md`: moderate drift (missing light/`data-theme` modes, `"SF Pro Display"` & `--font-mono`, `--text-title`/`--text-title-sm`/`--text-meta`, `--space-3`/`--space-6`/`--space-7`, motion tokens/keyframes, and inline SVG / 15px icon exceptions).
+  - `design/README.md`: minor drift (`11 contexts` vs `10` mode keys in `design/tokens.json`).
+  - `docs/content-inventory.md` & `docs/superpowers/specs/2026-07-16-myticker-{gold-popup-surface-refinement,settings-form-cadence}.md`: minor label drift (`Settings` vs `MyTicker settings` on `popup.html:606`, `Save changes` on `options.html:2804`).
+  - `docs/information-architecture.md`: no drift detected.
+- Rewrote `brand.md`, `DESIGN.md`, and `design/README.md` on `design/2026-11-30` from `design/tokens.json` and `design/motion.json` (no product code modified).
