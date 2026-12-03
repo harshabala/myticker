@@ -1,13 +1,33 @@
 # MyTicker design system (machine-readable)
 
-Generated from code for Narada workstream 3d. Do not edit `tokens.json` or `motion.json` by hand: change the source CSS (`brand.css`, `motion.css`) and re-extract.
+Full design capture for MyTicker (`design/full`), built from code (`brand.css`, `motion.css`, `ticker.css`, `popup.html`, `options.html`, `contentScript.js`). Do not edit `tokens.json` or `motion.json` by hand: change the source, then re-extract.
 
-- `tokens.json`: every CSS custom property in `brand.css` and `motion.css` (69 tokens) in W3C design-token format. Each one has a type, its `:root` value, theme and reduced-transparency overrides under `$extensions.modes` (10 contexts), and `source: "file:line"`.
-- `motion.json`: the duration and easing tokens (12), every `@keyframes` across CSS and extension HTML (`pts-scroll`, `panelFadeIn`) with steps and source, and every `prefers-reduced-motion` block (7 sources).
-- `tools/extract_css_tokens.py`: the reference extractor (supports comma-separated token files and HTML `<style>` blocks).
+- `tokens.json`: CSS custom properties in `brand.css` & `motion.css` (W3C design-token format) with `:root` values, Light/Dark mode overrides under `$extensions.modes`, and `source: "file:line"`.
+- `motion.json`: duration/easing tokens, `@keyframes` (`pts-scroll`, `panelFadeIn`) with steps and source, and `prefers-reduced-motion` blocks.
+- `inventory.md`: code-verified checklist of all screens, components, states, flows, and modes with `source: file:line`.
+- `component-map.json`: mapping of all 23 `ComponentSet`s (48 variants), 14 `Screen / *` frames (28 Dark + Light), and 9 flows to their OpenPencil node IDs and source files.
+- `fig.json`: machine-readable manifest of pages, modes, counts, and regenerate commands.
+- `myticker.fig`: 6-page OpenPencil document (`Tokens`, `Motion`, `Components`, `States`, `Screens`, `Flows`).
 
-Regenerate:
+## Coverage Table
 
-    python3 -I design/tools/extract_css_tokens.py . brand.css,motion.css .
+| Category | Inventory (`design/inventory.md`) | `.fig` (`design/myticker.fig`) | Coverage | Notes |
+|---|---|---|---|---|
+| **Screens** | 14 | 14 (28 frames: Dark + Light) | 100% | Every Popup view, Options tab, Toast overlay, and Content Script tape state |
+| **Components** | 23 | 23 (`COMPONENT_SET`s) | 100% | Every reusable UI control, card, table, banner, and Shadow DOM tape primitive |
+| **States / Variants** | 48 keyframe/component variants | 48 (`COMPONENT`s, 187 instances) | 100% | Every variant/state rendered as instances on `States` and `Screens` |
+| **Flows** | 9 | 9 (`13` connectors) | 100% | All user journeys from onboarding to diagnostics |
 
-OpenPencil document: `design/myticker.fig`, with `Tokens`, `Motion`, `States`, and `Screens` pages.
+## Regenerate
+
+1. Re-extract tokens and motion from code:
+
+    python3 -I design/tools/extract_css_tokens.py . brand.css .
+
+2. Rebuild `Components`, `States`, `Screens`, and `Flows` in `design/myticker.fig`:
+
+    node design/tools/build_full_fig.mjs
+
+3. Export PNGs and run strict lint:
+
+    openpencil lint design/myticker.fig --preset strict

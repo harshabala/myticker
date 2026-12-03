@@ -1,0 +1,561 @@
+{
+  "product": "MyTicker",
+  "components": [
+    {
+      "id": "1234747860:35",
+      "name": "Action Button",
+      "type": "COMPONENT_SET",
+      "source": "options.html:902,popup.html:294",
+      "variants": [
+        {
+          "id": "1234747860:25",
+          "name": "Variant=Primary, State=Default"
+        },
+        {
+          "id": "1234747860:27",
+          "name": "Variant=Primary, State=Focus"
+        },
+        {
+          "id": "1234747860:29",
+          "name": "Variant=Primary, State=Disabled"
+        },
+        {
+          "id": "1234747860:31",
+          "name": "Variant=Primary, State=Saved"
+        },
+        {
+          "id": "1234747860:33",
+          "name": "Variant=Secondary, State=Default"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:40",
+      "name": "Icon Utility Button",
+      "type": "COMPONENT_SET",
+      "source": "popup.html:48,options.html:720",
+      "variants": [
+        {
+          "id": "1234747860:36",
+          "name": "Variant=Gear, State=Default"
+        },
+        {
+          "id": "1234747860:38",
+          "name": "Variant=Copy, State=Default"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:45",
+      "name": "Site Action Button",
+      "type": "COMPONENT_SET",
+      "source": "popup.html:90,popup.js:764",
+      "variants": [
+        {
+          "id": "1234747860:41",
+          "name": "State=Default"
+        },
+        {
+          "id": "1234747860:43",
+          "name": "State=Disabled"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:50",
+      "name": "Tab Bar",
+      "type": "COMPONENT_SET",
+      "source": "popup.html:112,options.html:40",
+      "variants": [
+        {
+          "id": "1234747860:46",
+          "name": "Surface=Popup, Selected=Holdings"
+        },
+        {
+          "id": "1234747860:48",
+          "name": "Surface=Options, Selected=Portfolio"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:55",
+      "name": "Text Input",
+      "type": "COMPONENT_SET",
+      "source": "options.html:269,popup.html:111",
+      "variants": [
+        {
+          "id": "1234747860:51",
+          "name": "State=Default"
+        },
+        {
+          "id": "1234747860:53",
+          "name": "State=Focus"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:60",
+      "name": "Select Dropdown",
+      "type": "COMPONENT_SET",
+      "source": "options.html:274,2371",
+      "variants": [
+        {
+          "id": "1234747860:56",
+          "name": "State=Default"
+        },
+        {
+          "id": "1234747860:58",
+          "name": "State=Focus"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:65",
+      "name": "Toggle Switch",
+      "type": "COMPONENT_SET",
+      "source": "options.html:852,2715",
+      "variants": [
+        {
+          "id": "1234747860:61",
+          "name": "State=Checked"
+        },
+        {
+          "id": "1234747860:63",
+          "name": "State=Unchecked"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:70",
+      "name": "Radio Option Group",
+      "type": "COMPONENT_SET",
+      "source": "options.html:1650,2762",
+      "variants": [
+        {
+          "id": "1234747860:66",
+          "name": "State=Checked"
+        },
+        {
+          "id": "1234747860:68",
+          "name": "State=Unchecked"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:73",
+      "name": "Speed Control",
+      "type": "COMPONENT_SET",
+      "source": "options.html:1697,2777",
+      "variants": [
+        {
+          "id": "1234747860:71",
+          "name": "State=Default"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:78",
+      "name": "Drop Zone",
+      "type": "COMPONENT_SET",
+      "source": "options.html:953,2440",
+      "variants": [
+        {
+          "id": "1234747860:74",
+          "name": "State=Default"
+        },
+        {
+          "id": "1234747860:76",
+          "name": "State=DragOver"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:83",
+      "name": "Hero & Surface Card",
+      "type": "COMPONENT_SET",
+      "source": "popup.html:161,options.html:186",
+      "variants": [
+        {
+          "id": "1234747860:79",
+          "name": "State=Default"
+        },
+        {
+          "id": "1234747860:81",
+          "name": "State=Highlighted"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:88",
+      "name": "Disclosure Accordion",
+      "type": "COMPONENT_SET",
+      "source": "options.html:554,2424",
+      "variants": [
+        {
+          "id": "1234747860:84",
+          "name": "State=Collapsed"
+        },
+        {
+          "id": "1234747860:86",
+          "name": "State=Open"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:95",
+      "name": "Status Pill",
+      "type": "COMPONENT_SET",
+      "source": "popup.html:180,options.html:383",
+      "variants": [
+        {
+          "id": "1234747860:89",
+          "name": "Tone=Live"
+        },
+        {
+          "id": "1234747860:91",
+          "name": "Tone=Stale"
+        },
+        {
+          "id": "1234747860:93",
+          "name": "Tone=Error"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:98",
+      "name": "Warning Banner",
+      "type": "COMPONENT_SET",
+      "source": "options.html:420,2323",
+      "variants": [
+        {
+          "id": "1234747860:96",
+          "name": "State=Visible"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:103",
+      "name": "Wizard Stepper",
+      "type": "COMPONENT_SET",
+      "source": "popup.html:417,options.html:436",
+      "variants": [
+        {
+          "id": "1234747860:99",
+          "name": "State=Next"
+        },
+        {
+          "id": "1234747860:101",
+          "name": "State=Done"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:108",
+      "name": "Preview Table",
+      "type": "COMPONENT_SET",
+      "source": "options.html:1056,2475",
+      "variants": [
+        {
+          "id": "1234747860:104",
+          "name": "State=Populated"
+        },
+        {
+          "id": "1234747860:106",
+          "name": "State=Empty"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:111",
+      "name": "Chip Tag",
+      "type": "COMPONENT_SET",
+      "source": "options.html:682,809",
+      "variants": [
+        {
+          "id": "1234747860:109",
+          "name": "State=Default"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:116",
+      "name": "Toast Notification",
+      "type": "COMPONENT_SET",
+      "source": "options.html:1129,2907",
+      "variants": [
+        {
+          "id": "1234747860:112",
+          "name": "Tone=Success"
+        },
+        {
+          "id": "1234747860:114",
+          "name": "Tone=Error"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:119",
+      "name": "Error Log Entry",
+      "type": "COMPONENT_SET",
+      "source": "options.html:1274,2382",
+      "variants": [
+        {
+          "id": "1234747860:117",
+          "name": "State=Visible"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:122",
+      "name": "Ambient Tape Preview",
+      "type": "COMPONENT_SET",
+      "source": "popup.html:439,popup.js:386",
+      "variants": [
+        {
+          "id": "1234747860:120",
+          "name": "State=Static"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:129",
+      "name": "Shadow Ticker Strip",
+      "type": "COMPONENT_SET",
+      "source": "ticker.css:53,contentScript.js:498",
+      "variants": [
+        {
+          "id": "1234747860:123",
+          "name": "State=Scrolling"
+        },
+        {
+          "id": "1234747860:125",
+          "name": "State=Paused"
+        },
+        {
+          "id": "1234747860:127",
+          "name": "State=Stale"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:136",
+      "name": "Shadow Ticker Item",
+      "type": "COMPONENT_SET",
+      "source": "ticker.css:174,contentScript.js:720",
+      "variants": [
+        {
+          "id": "1234747860:130",
+          "name": "Trend=Up"
+        },
+        {
+          "id": "1234747860:132",
+          "name": "Trend=Down"
+        },
+        {
+          "id": "1234747860:134",
+          "name": "Trend=Flat"
+        }
+      ]
+    },
+    {
+      "id": "1234747860:143",
+      "name": "Mover & Watchlist Row",
+      "type": "COMPONENT_SET",
+      "source": "popup.html:322,popup.js:489",
+      "variants": [
+        {
+          "id": "1234747860:137",
+          "name": "Trend=Positive"
+        },
+        {
+          "id": "1234747860:139",
+          "name": "Trend=Negative"
+        },
+        {
+          "id": "1234747860:141",
+          "name": "Trend=Unavailable"
+        }
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "1234747860:411",
+      "name": "Screen / Popup — Loading (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:418",
+      "name": "Screen / Popup — Loading (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:425",
+      "name": "Screen / Popup — Setup Checklist (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:436",
+      "name": "Screen / Popup — Setup Checklist (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:447",
+      "name": "Screen / Popup — Empty / Waiting (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:456",
+      "name": "Screen / Popup — Empty / Waiting (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:465",
+      "name": "Screen / Popup — Holdings Tab (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:476",
+      "name": "Screen / Popup — Holdings Tab (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:487",
+      "name": "Screen / Popup — Watchlist Tab (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:498",
+      "name": "Screen / Popup — Watchlist Tab (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:509",
+      "name": "Screen / Popup — Site Escape Footer (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:518",
+      "name": "Screen / Popup — Site Escape Footer (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:527",
+      "name": "Screen / Options — Portfolio Tab (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:540",
+      "name": "Screen / Options — Portfolio Tab (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:553",
+      "name": "Screen / Options — Watchlist Tab (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:566",
+      "name": "Screen / Options — Watchlist Tab (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:579",
+      "name": "Screen / Options — Crypto Tab (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:592",
+      "name": "Screen / Options — Crypto Tab (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:605",
+      "name": "Screen / Options — Data & Diagnostics (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:618",
+      "name": "Screen / Options — Data & Diagnostics (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:631",
+      "name": "Screen / Options — Appearance Tab (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:644",
+      "name": "Screen / Options — Appearance Tab (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:657",
+      "name": "Screen / Options — Toast Overlay (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:664",
+      "name": "Screen / Options — Toast Overlay (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:671",
+      "name": "Screen / Content — Live Ticker Strip (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:680",
+      "name": "Screen / Content — Live Ticker Strip (Light)",
+      "source": null
+    },
+    {
+      "id": "1234747860:689",
+      "name": "Screen / Content — Suspended / Hidden (Dark)",
+      "source": null
+    },
+    {
+      "id": "1234747860:698",
+      "name": "Screen / Content — Suspended / Hidden (Light)",
+      "source": null
+    }
+  ],
+  "flows": [
+    {
+      "id": "1234747860:710",
+      "name": "Flow 1: First-Run Onboarding -> Setup Wizard -> Live P&L"
+    },
+    {
+      "id": "1234747860:784",
+      "name": "Flow 2: Broker CSV / Demo Sample Import"
+    },
+    {
+      "id": "1234747860:809",
+      "name": "Flow 3: Finnhub Key & Encrypted Vault"
+    },
+    {
+      "id": "1234747860:834",
+      "name": "Flow 4: India Automatic Pricing Verification"
+    },
+    {
+      "id": "1234747860:859",
+      "name": "Flow 5: Watchlist Management"
+    },
+    {
+      "id": "1234747860:888",
+      "name": "Flow 6: Crypto Mode & Wallet CSV Import"
+    },
+    {
+      "id": "1234747860:915",
+      "name": "Flow 7: Live Strip -> Pause -> Hide on Site"
+    },
+    {
+      "id": "1234747860:951",
+      "name": "Flow 8: Appearance, Speed & Tape Scale"
+    },
+    {
+      "id": "1234747860:978",
+      "name": "Flow 9: Diagnostics & Setup Error Inspection"
+    }
+  ]
+}

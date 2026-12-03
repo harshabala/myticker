@@ -264,3 +264,22 @@ Done:
   2. `no-mixed-styles`: `262` (`Tokens`: 84, `Motion`: 23, `States`: 69, `Screens`: 86)
   3. `prefer-auto-layout`: `124` (`Tokens`: 38, `Motion`: 32, `States`: 34, `Screens`: 20)
 - Assessment: None of the top 3 warning rules hide a real A4 problem. `text-style-required` and `no-mixed-styles` appear uniformly on text layers due to `.fig` text-style serialization without Figma typography style bindings; `prefer-auto-layout` reflects intentional absolute-positioned showcase frames. No `.fig` or product code changes made.
+
+## 2026-12-03, Antigravity (Full Design Capture — `design/full`)
+Workstream: Full Design Capture in OpenPencil (`DESIGN-FULL-2026-11-30.md`)
+Done:
+- Cut branch `design/full` from `origin/main` (`1d02b22`). No product code changed.
+- Created code-verified `design/inventory.md` with `source: file:line` citations: `14` screens, `23` components, `9` user flows across Dark/Light themes, reduced motion, reduced transparency, high contrast, `340px` popup, responsive options breakpoints, and Shadow DOM tape scale/scroll/suspend modes.
+- Created `design/tools/build_full_fig.mjs` and built the 6-page `design/myticker.fig` (`1245` nodes):
+  - `Tokens` (`154` nodes) and `Motion` (`110` nodes) preserved, plus `FLOAT` variables (`space/*`, `radius/*`, `text/*`) and contrast-safe semantic helpers added to `MyTicker Colors`.
+  - `Components` (`122` nodes): `23` `COMPONENT_SET`s / `48` `COMPONENT` variants bound to `MyTicker Colors` variables with `source: file:line` descriptions.
+  - `States` (`264` nodes): 23 component rows rendered as live instances of every variant/state.
+  - `Screens` (`299` nodes): all 14 inventory screens in both `Dark` and `Light` modes (`28` frames, `Screen / <name>`) composed from component instances with synthetic fixture data (`AAPL`, `TCS.NS`, `BTC`).
+  - `Flows` (`296` nodes): all 9 user flows rendered left-to-right with `13` labelled `createConnector()` edges.
+- Generated `design/component-map.json`, `design/fig.json`, and updated `design/README.md` with the 100% coverage table and regenerate steps.
+- Exported all 6 pages to `design/screenshots/{tokens,motion,components,states,screens,flows}.png`.
+
+Verified:
+- `openpencil info design/myticker.fig`: `6 pages, 1245 nodes` (`23 COMPONENT_SET`, `48 COMPONENT`, `187 INSTANCE`, `13 CONNECTOR`).
+- `openpencil lint design/myticker.fig --preset strict`: `0 errors, 1450 warnings, 0 info`.
+- Plan score: `6/10` (unchanged — remaining points require owner live-site overlap check, feel, and publish).

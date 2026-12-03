@@ -1,0 +1,23 @@
+{
+  "product": "MyTicker",
+  "slug": "myticker",
+  "fig": "design/myticker.fig",
+  "tokens": "design/tokens.json",
+  "motion": "design/motion.json",
+  "inventory": "design/inventory.md",
+  "componentMap": "design/component-map.json",
+  "pages": ["Tokens", "Motion", "Components", "States", "Screens", "Flows"],
+  "modes": ["Dark", "Light"],
+  "counts": {
+    "screens": 14,
+    "screenFrames": 28,
+    "components": 23,
+    "variantsAndStates": 48,
+    "flows": 9
+  },
+  "regenerate": {
+    "tokensAndMotion": "python3 -I design/tools/extract_css_tokens.py . brand.css .",
+    "fullFig": "node design/tools/build_full_fig.mjs",
+    "lint": "openpencil lint design/myticker.fig --preset strict"
+  }
+}
