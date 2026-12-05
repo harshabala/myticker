@@ -1,6 +1,6 @@
 # MyTicker UI Inventory (`design/inventory.md`)
 
-Code-verified inventory of `/Users/harshabalakrishnan/Developer/myticker`.
+Code-verified inventory of `~/Developer/myticker`.
 
 ---
 
